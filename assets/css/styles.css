@@ -2,21 +2,6 @@
    Estilos generales para toda la página
 ========================================== */
 
-/* Estilos base del cuerpo de la página */
-
-/* Grid para el Layout General
-
-display: grid activa el modo de cuadrícula
-grid-template-rows: define el tamaño de las 4 filas (header, nav, main, footer)
-1fr:hace que el main ocupe todo el espacio sobrante
-min-height: asegura que el sitio ocupe toda la pantalla 
-*/
-
-   .container {
-    display: grid; 
-    grid-template-rows: auto auto 1fr auto; 
-    min-height: 100vh; 
-}
 body {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
@@ -25,53 +10,6 @@ body {
   margin: 0;
   padding: 0;
 }
-
-/*=================================================== */
-
-/* Flexbox para el menú de navegación
-
-display: flex activa el modo flexbox en el ul
-justify-content:distribuye los elementos con espacio uniforme alrededor de cada uno
-list-style: none elimina los puntos de la lista
-*/
-nav ul {
-  display: flex;
-  justify-content: space-around;
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-/* Flexbox para el formulario de contacto
-
-display: flex activa el modo flexbox en el formulario
-flex-wrap: permite que los campos se reorganicen automáticamente cuando no entran en una sola fila
-gap: 15px agrega un espacio de 15px entre los campos
-*/
-#formulario-contacto {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 15px;
-}
-
-/* Los label ocupan el 100% del ancho */
-#formulario-contacto label {
-  width: 100%;
-}
-
-/* Los input y select ocupan el 100% del ancho */
-#formulario-contacto input,
-#formulario-contacto select {
-  width: 100%;
-}
-
-/* El textarea y el botón ocupan el 100% del ancho */
-#formulario-contacto textarea,
-#formulario-contacto button {
-  width: 100%;
-}
-
-/*=================================================== */
 
 /* Estilos para los títulos */
 h1,
@@ -95,9 +33,9 @@ a {
   text-decoration: none;
 }
 
-/* ==========================================
-   Efectos al interactuar con elementos
-========================================== */
+/* ==================================================
+   PSEUDOCLASES, Efectos al interactuar con elementos
+===================================================== */
 
 /* Efecto al pasar el mouse sobre un enlace */
 a:hover {
@@ -118,9 +56,100 @@ select:focus {
   outline: none;
 }
 
-/* ==========================================
-   Estilos para elementos únicos de la página
-========================================== */
+/* ===============================
+Grid para el contenedor principal
+==================================*/
+
+/* Grid para el Layout General
+display: grid activa el modo de cuadrícula
+grid-template-rows: define el tamaño de las 4 filas (header, nav, main, footer)
+1fr: hace que el main ocupe todo el espacio sobrante
+min-height: asegura que el sitio ocupe toda la pantalla
+*/
+.container {
+  display: grid;
+  grid-template-rows: auto auto 1fr auto;
+  min-height: 100vh;
+}
+
+/* Grid para la lista de funciones
+display: grid activa el modo grid en el ul
+grid-template-columns: crea 2 columnas de igual tamaño
+gap: 20px agrega un espacio de 20px entre los elementos
+*/
+main ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+/* ============================================
+   FLEXBOX: Estilos de distribución con Flexbox
+=============================================== */
+
+/* Flexbox para el menú de navegación
+display: flex activa el modo flexbox en el ul
+justify-content: distribuye los elementos con espacio uniforme alrededor de cada uno
+list-style: none elimina los puntos de la lista
+*/
+nav ul {
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Flexbox para el formulario de contacto
+display: flex activa el modo flexbox en el formulario
+flex-wrap: permite que los campos se reorganicen automáticamente cuando no entran en una sola fila
+gap: 15px agrega un espacio de 15px entre los campos
+*/
+#formulario-contacto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  background-color: #ffffff;
+  padding: 20px;
+  border: 1px solid #2e7d32;
+  border-radius: 8px;
+  max-width: 600px;
+}
+
+/* Los label ocupan el 100% del ancho */
+#formulario-contacto label {
+  width: 100%;
+}
+
+/* Los input y select ocupan el 100% del ancho */
+#formulario-contacto input,
+#formulario-contacto select {
+  width: 100%;
+}
+
+/* El textarea y el botón ocupan el 100% del ancho */
+#formulario-contacto textarea,
+#formulario-contacto button {
+  width: 100%;
+}
+
+/* Flexbox para el footer
+display: flex activa el modo flexbox en el footer
+flex-direction: column apila el contenido verticalmente
+align-items: center centra todo horizontalmente
+*/
+footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #1b5e20;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+/* =========================================
+  Estilos para elementos únicos de la página
+============================================ */
 
 /* Estilos para el menú de navegación principal */
 #menu-principal {
@@ -135,29 +164,8 @@ select:focus {
   margin-right: 15px;
 }
 
-/* 
-Grid para la lista de funciones
-display: grid activa el modo grid en el ul
-grid-template-columns:crea 2 columnas de igual tamaño
-gap: 20px agrega un espacio de 20px entre los elementos
-*/
-main ul {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 20px;
-}
-
-/* Estilos para el formulario de contacto */
-#formulario-contacto {
-  background-color: #ffffff;
-  padding: 20px;
-  border: 1px solid #2e7d32;
-  border-radius: 8px;
-  max-width: 600px;
-}
-
-/* ==========================================
-   Clases reutilizables en cualquier página
+/* =======================================
+  Clases reutilizables en cualquier página
 ========================================== */
 
 /* Clase para resaltar información importante */
@@ -195,9 +203,9 @@ main ul {
   list-style-type: none;
 }
 
-/* ==========================================
-   Estilos para los campos del formulario
-========================================== */
+/* =====================================
+  Estilos para los campos del formulario
+======================================== */
 
 /* Estilos para todos los inputs de texto */
 input[type="text"],
@@ -212,34 +220,30 @@ input[type="tel"] {
   font-size: 14px;
 }
 
-/* ==========================================
-   Estilos para elementos dentro de otros
-========================================== */
+/* =====================================
+  Estilos para elementos dentro de otros
+======================================== */
 
 /* Estilos para los párrafos dentro del footer */
 footer p {
   color: #ffffff;
   font-size: 14px;
-  text-align: center;
   margin: 5px 0;
 }
 
+/* Estilos para el enlace dentro del footer */
 footer a {
   color: #a5d6a7;
   text-decoration: underline;
 }
 
-/* ==========================================
-   ESTILOS DE COMPONENTES GENERALES
-========================================== */
-
-/* Estilos del footer */
-footer {
-  background-color: #1b5e20;
-  text-align: center;
-  padding: 20px;
-  margin-top: 30px;
+footer a:hover {
+  color: #ffffff;
 }
+
+/* =====================
+   COMPONENTES GENERALES
+======================== */
 
 /* Estilos para las imágenes */
 figure {
