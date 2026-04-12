@@ -26,6 +26,8 @@ body {
   padding: 0;
 }
 
+/*=================================================== */
+
 /* Flexbox para el menú de navegación
 
 display: flex activa el modo flexbox en el ul
@@ -39,6 +41,37 @@ nav ul {
   margin: 0;
   padding: 0;
 }
+
+/* Flexbox para el formulario de contacto
+
+display: flex activa el modo flexbox en el formulario
+flex-wrap: permite que los campos se reorganicen automáticamente cuando no entran en una sola fila
+gap: 15px agrega un espacio de 15px entre los campos
+*/
+#formulario-contacto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* Los label ocupan el 100% del ancho */
+#formulario-contacto label {
+  width: 100%;
+}
+
+/* Los input y select ocupan el 100% del ancho */
+#formulario-contacto input,
+#formulario-contacto select {
+  width: 100%;
+}
+
+/* El textarea y el botón ocupan el 100% del ancho */
+#formulario-contacto textarea,
+#formulario-contacto button {
+  width: 100%;
+}
+
+/*=================================================== */
 
 /* Estilos para los títulos */
 h1,
