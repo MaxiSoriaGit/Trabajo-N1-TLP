@@ -1,109 +1,133 @@
 <!DOCTYPE html>
 <html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Contacto - Instituto de Asistencia Social</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
 
-<head>
-  <meta charset="UTF-8" />
-  <title>Contacto - Instituto de Asistencia Social</title>
-  <link rel="stylesheet" href="assets/css/styles.css" />
-</head>
+  <body>
+    <div class="container">
+    <!-- Encabezado principal, igual al index.html -->
+    <h1>Instituto de Asistencia Social - IAS</h1>
+    <h2>Organismo de Control de Juegos de Azar - Formosa</h2>
 
-<body>
-  <!-- Encabezado principal, igual al index.html -->
-  <h1>Instituto de Asistencia Social - IAS</h1>
-  <h2>Organismo de Control de Juegos de Azar - Formosa</h2>
+    <!-- Barra de navegación, igual al index.html -->
+    <nav id="menu-principal">
+      <a href="/index.html">Inicio</a> |
+      <a href="/sobre-ias.html">Sobre El IAS</a> |
+      <a href="/funciones.html">Funciones</a> |
+      <a href="/contacto.html">Contacto</a>
+    </nav>
 
-  <!-- Barra de navegación, igual al index.html -->
-  <nav id="menu-principal">
-    <a href="/index.html">Inicio</a> |
-    <a href="/sobre-ias.html">Sobre El IAS</a> |
-    <a href="/funciones.html">Funciones</a> |
-    <a href="/contacto.html">Contacto</a>
-  </nav>
+    <main>
+      <!-- Sección con información de contacto -->
+      <section>
+        <h2>Contacto</h2>
 
-  <main>
-    <!-- Sección con información de contacto -->
-    <section>
-      <h2>Contacto</h2>
+        <ul>
+          <!-- address: elemento semántico para direcciones físicas -->
+          <li>
+            <address>Belgrano 798 - Formosa Capital CP P3600COR</address>
+          </li>
 
-      <ul>
-        <!-- address: elemento semántico para direcciones físicas -->
-        <li>
-          <address>Belgrano 798 - Formosa Capital CP P3600COR</address>
-        </li>
+          <!-- Teléfonos -->
+          <li>(+54) (370) 4429568</li>
 
-        <!-- Teléfonos -->
-        <li>(+54) (370) 4429568</li>
+          <!-- Correo-->
+          <li>
+            <a href="mailto:info@ias.gob.ar">info@ias.gob.ar</a>
+          </li>
+        </ul>
 
-        <!-- Correo-->
-        <li>
-          <a href="mailto:info@ias.gob.ar">info@ias.gob.ar</a>
-        </li>
-      </ul>
+        <!-- Mapa de ubicación con enlace a Google Maps -->
 
-      <!-- Mapa de ubicación con enlace a Google Maps -->
+        <figure>
+          <img
+            src="assets/imagenes/mapa.png"
+            alt="Programa de juego responsable del Instituto de Asistencia Social de Formosa"
+          />
+        </figure>
+      </section>
 
-      <figure>
-        <img src="assets/imagenes/mapa.png"
-          alt="Programa de juego responsable del Instituto de Asistencia Social de Formosa" />
-      </figure>
-    </section>
+      <!-- Sección con formulario de consulta -->
+      <section>
+        <!-- action="#" no envía a ningún servidor, method="post" envía datos de forma segura -->
+        <form id="formulario-contacto" action="#" method="post">
+          <!-- Campo Nombre: required lo hace obligatorio -->
+          <label for="nombre">Nombre completo:</label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Ingresá tu nombre"
+            required
+          />
 
-    <!-- Sección con formulario de consulta -->
-    <section>
-      <!-- action="#" no envía a ningún servidor, method="post" envía datos de forma segura -->
-      <form id="formulario-contacto" action="#" method="post">
-        <!-- Campo Nombre: required lo hace obligatorio -->
-        <label for="nombre">Nombre completo:</label>
-        <input type="text" id="nombre" name="nombre" placeholder="Ingresá tu nombre" required />
+          <!-- Campo Email -->
+          <label for="email">Correo electrónico:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Ingresá tu email"
+            required
+          />
 
-        <!-- Campo Email -->
-        <label for="email">Correo electrónico:</label>
-        <input type="email" id="email" name="email" placeholder="Ingresá tu email" required />
+          <!-- Campo Teléfono -->
+          <label for="telefono">Teléfono:</label>
+          <input
+            type="tel"
+            id="telefono"
+            name="telefono"
+            placeholder="Ej: 3704123456"
+          />
 
-        <!-- Campo Teléfono -->
-        <label for="telefono">Teléfono:</label>
-        <input type="tel" id="telefono" name="telefono" placeholder="Ej: 3704123456" />
+          <!-- Select con motivo de consulta -->
+          <label for="motivo">Motivo de consulta:</label>
+          <select id="motivo" name="motivo" required>
+            <option value="">-- Seleccioná una opción --</option>
+            <option value="informacion">Solicitud de información</option>
+            <option value="licencias">Licencias y habilitaciones</option>
+            <option value="juego-responsable">Juego responsable</option>
+            <option value="denuncias">Denuncias</option>
+          </select>
+          <br />
+          <br />
 
-        <!-- Select con motivo de consulta -->
-        <label for="motivo">Motivo de consulta:</label>
-        <select id="motivo" name="motivo" required>
-          <option value="">-- Seleccioná una opción --</option>
-          <option value="informacion">Solicitud de información</option>
-          <option value="licencias">Licencias y habilitaciones</option>
-          <option value="juego-responsable">Juego responsable</option>
-          <option value="denuncias">Denuncias</option>
-        </select>
-        <br />
-        <br />
+          <!-- Campo Mensaje -->
+          <label for="mensaje">Mensaje:</label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            placeholder="Escribí tu consulta acá"
+            required
+          ></textarea>
 
-        <!-- Campo Mensaje -->
-        <label for="mensaje">Mensaje:</label>
-        <textarea id="mensaje" name="mensaje" placeholder="Escribí tu consulta acá" required></textarea>
+          <!-- Botón de envío -->
+          <button type="submit">Enviar consulta</button>
+        </form>
+      </section>
 
-        <!-- Botón de envío -->
-        <button type="submit">Enviar consulta</button>
-      </form>
-    </section>
+      <!-- details/summary: muestra u oculta contenido al hacer clic -->
+      <details>
+        <summary>Horarios de atención extendidos</summary>
+        <ul>
+          <li>Lunes a Viernes: 7:00 - 15:00</li>
+          <li>Sábados: 8:00 - 12:00</li>
+          <li>Feriados nacionales: cerrado</li>
+          <li>Guardia telefónica: 24hs al (370) 4429568</li>
+        </ul>
+      </details>
+    </main>
 
-    <!-- details/summary: muestra u oculta contenido al hacer clic -->
-    <details>
-      <summary>Horarios de atención extendidos</summary>
-      <ul>
-        <li>Lunes a Viernes: 7:00 - 15:00</li>
-        <li>Sábados: 8:00 - 12:00</li>
-        <li>Feriados nacionales: cerrado</li>
-        <li>Guardia telefónica: 24hs al (370) 4429568</li>
-      </ul>
-    </details>
-  </main>
-
-  <footer>
-    <p>
-      &copy; 2026 <strong>Instituto de Asistencia Social - IAS</strong>. Todos
-      los derechos reservados.
-    </p>
-    <p><a href="mailto:info@ias.gob.ar">info@ias.gob.ar</a></p>
-  </footer>
-</body>
-
+    <footer>
+      <p>
+        &copy; 2026 <strong>Instituto de Asistencia Social - IAS</strong>. Todos
+        los derechos reservados.
+      </p>
+      <p><a href="mailto:info@ias.gob.ar">info@ias.gob.ar</a></p>
+    </footer>
+  </div>
+  </body>
 </html>

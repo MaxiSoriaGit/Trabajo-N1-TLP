@@ -3,6 +3,20 @@
 ========================================== */
 
 /* Estilos base del cuerpo de la página */
+
+/* Grid para el Layout General
+
+_display: grid activa el modo de cuadrícula
+_grid-template-rows: define el tamaño de las 4 filas (header, nav, main, footer)
+_1fr:hace que el main ocupe todo el espacio sobrante
+_min-height: asegura que el sitio ocupe toda la pantalla 
+*/
+
+   .container {
+    display: grid; 
+    grid-template-rows: auto auto 1fr auto; 
+    min-height: 100vh; 
+}
 body {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 16px;
