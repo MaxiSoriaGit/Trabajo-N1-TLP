@@ -83,6 +83,7 @@ main ul {
   gap: 20px;
 }
 
+
 /* ============================================
    FLEXBOX: Estilos de distribución con Flexbox
 =============================================== */
@@ -158,12 +159,22 @@ footer {
   width: 100%;
 }
 
+/*transition: background-color 0.3s: transicion suave al 
+pasar el mouse */
 #menu-principal a {
   color: #ffffff;
   font-weight: bold;
+  padding: 8px 16px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
   margin-right: 15px;
 }
 
+/*efecto hover en los enlaces del menu*/
+#menu-principal a:hover {
+  background-color: #1b5e20;
+
+}
 /* =======================================
   Clases reutilizables en cualquier página
 ========================================== */
