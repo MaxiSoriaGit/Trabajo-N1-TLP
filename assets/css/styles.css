@@ -83,6 +83,20 @@ main ul {
   gap: 20px;
 }
 
+/*transition: box-shadow 0.3s: transicion suave para el efecto hover*/
+.servicio-item {
+  background-color: #ffffff;
+  border: 1px solid #2e7d32;
+  border-radius: 6px;
+  padding: 15px;
+  list-style-type: none;
+  transition: box-shadow 0.3s;
+}
+/*sombra suave al pasar el mouse sobre cada funcion*/
+.servicio-item:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
 
 /* ============================================
    FLEXBOX: Estilos de distribución con Flexbox
