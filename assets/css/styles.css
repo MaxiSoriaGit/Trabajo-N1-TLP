@@ -102,6 +102,18 @@ select:focus {
   margin-right: 15px;
 }
 
+/* 
+Grid para la lista de funciones
+display: grid activa el modo grid en el ul
+grid-template-columns:crea 2 columnas de igual tamaño
+gap: 20px agrega un espacio de 20px entre los elementos
+*/
+main ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
 /* Estilos para el formulario de contacto */
 #formulario-contacto {
   background-color: #ffffff;
