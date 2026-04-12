@@ -153,14 +153,16 @@ gap: 15px agrega un espacio de 15px entre los campos
 display: flex activa el modo flexbox en el footer
 flex-direction: column apila el contenido verticalmente
 align-items: center centra todo horizontalmente
+gap: 8px: agrega espacio uniforme entre los elementos del footer
 */
 footer {
   display: flex;
   flex-direction: column;
   align-items: center;
   background-color: #1b5e20;
-  padding: 20px;
+  padding: 30px 20px;
   margin-top: 30px;
+  gap: 8px
 }
 
 /* =========================================
@@ -255,13 +257,14 @@ input[type="tel"] {
 footer p {
   color: #ffffff;
   font-size: 14px;
-  margin: 5px 0;
+  margin: 0;
 }
 
 /* Estilos para el enlace dentro del footer */
 footer a {
   color: #a5d6a7;
   text-decoration: underline;
+  transition: color 0.3s;
 }
 
 footer a:hover {
